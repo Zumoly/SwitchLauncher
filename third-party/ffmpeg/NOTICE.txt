@@ -1,0 +1,11 @@
+Switch Launcher's built-in MP4 player uses FFmpeg 7.1.4, copyright the
+FFmpeg developers, under the GNU Lesser General Public License version 2.1
+or later.
+
+This directory contains the original FFmpeg release source and the exact
+Switch build recipe. The upstream copyright and LGPL texts are in the source
+archive. No GPL or nonfree FFmpeg components are enabled. Switch Launcher can
+be rebuilt and relinked with a modified compatible FFmpeg using its Makefile.
+
+Upstream source: https://ffmpeg.org/releases/ffmpeg-7.1.4.tar.xz
+SHA-256: 71f4aac3573ed9060489cb62526a6c7dda815ae10993789611acd7be9fa9fbf4

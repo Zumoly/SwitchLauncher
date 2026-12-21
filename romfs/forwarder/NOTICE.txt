@@ -1,0 +1,12 @@
+The files main and main.npdm are the MIT-licensed ExeFS loader template from
+TooTallNate/switch-nsp-forwarder, commit 845811585e0b0d8881745afd50eca25d203957fd.
+Source and provenance:
+https://github.com/TooTallNate/switch-nsp-forwarder/tree/845811585e0b0d8881745afd50eca25d203957fd/romfs/template/exefs
+The loader is based on switchbrew nx-hbloader. Its upstream MIT notice follows.
+Copyright 2017-2018 nx-hbloader Authors
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+The bundled hbl32-main and hbl32-main.npdm are from https://github.com/NaGaa95/sphaira at commit 5ac98f9a7b9c371281a52c7c25f2b8e39bb47557. Corresponding source and build instructions are in third-party/hbl32 in the source package. See the loader license there.

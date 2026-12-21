@@ -1,0 +1,8 @@
+libhaze, derived from Atmosphere-NX haze
+Upstream https://github.com/R-YaTian/libhaze
+Revision fb2eb7846739954dbe57f1d2eb49d960262f933c
+License GNU General Public License version 2 (see LICENSE)
+
+Local changes report USB initialization failures to the caller, release USB
+resources on initialization errors, and use the single-threaded path for
+uploads that fit in one buffer.

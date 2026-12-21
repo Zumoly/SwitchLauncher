@@ -1,0 +1,20 @@
+Switch Launcher uses the devkitPro Switch portlibs builds of:
+
+- MuPDF 1.17.0-1, copyright Artifex Software, Inc., GNU AGPL version 3 or later.
+  See MuPDF-COPYING.txt and MuPDF-README.txt.
+- libjpeg-turbo 2.1.2-2, under the IJG, BSD, and zlib licenses.
+  See libjpeg-turbo-LICENSE.md and the upstream source's README.ijg.
+
+The upstream source locations and expected SHA-256 checksums are specified
+in the included package recipes. The accompanying patch files match the
+checksums in those recipes. These are from devkitPro/pacman-packages commit
+bcdff7a0b99aaca1f5da04a09eb96a74d042163a:
+
+https://github.com/devkitPro/pacman-packages/tree/bcdff7a0b99aaca1f5da04a09eb96a74d042163a/switch
+
+The exact source archives referenced by the recipes are:
+https://www.mupdf.com/downloads/archive/mupdf-1.17.0-source.tar.xz
+https://github.com/libjpeg-turbo/libjpeg-turbo/archive/refs/tags/2.1.2.tar.gz
+
+Build the packages with their devkitPro recipes and rebuild Switch Launcher
+with the supplied application source and Makefile.
