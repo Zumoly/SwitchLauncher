@@ -1,127 +1,139 @@
-# Switch Launcher
+<div align="center">
+  <img src="icon.jpg" width="120" alt="Switch Launcher icon">
+  <h1>Switch Launcher</h1>
+  <p><strong>Your games, homebrew, files and media — together on Nintendo Switch.</strong></p>
+  <p>By <a href="https://github.com/Zumoly">Zumoly</a> · v1.8.81 · Nintendo Switch homebrew</p>
+</div>
 
-By Zumoly.
+Switch Launcher is a customizable game and homebrew library for Nintendo Switch. Organize your collection into folders, launch installed games and homebrew forwarders, discover NROs, and manage your microSD card directly from your console. It also includes a forwarder builder, NSP installer, file transfer tools, media viewers and a built-in music player.
 
-For an upgrade, copy SwitchLauncher.nro over /switch/SwitchFolders/SwitchFolders.nro on the SD card to keep the existing forwarder target. On a fresh installation, you can use /switch/SwitchLauncher/SwitchLauncher.nro and configure your forwarder for that path. The NRO has the new icon and author. Regenerate the HOME forwarder with the included icon.jpg if you also want its HOME tile to change.
+![Switch Launcher v1.8.81 showing a personalized homebrew folder, favorite tabs and storage information](docs/launcher-v1.8.81.jpg)
 
-The upper-right header shows free and total space for the SD card and the NAND user partition.
+## Feature highlights
 
-The launcher keeps its installed-title cache and your library in /config/switch-launcher. Existing installations move the entire /config/switch-folders directory on first launch, carrying folders, preferences, and custom icons forward. The first launch after updating classifies cached titles in the background. Forwarder filtering uses common title ID patterns and matching names from NROs under /switch. Custom titles can need a manual correction.
+### Library and launchers
 
-## Controls
+- Automatic **Homebrews (NRO)**, **Homebrews (Forwarders)**, **Switch Games** and **All** sections, with independent user-created folders.
+- Up to 32 named launcher profiles, each with its own collection, folders and custom ordering. Create, rename, switch or delete profiles; your last active profile is remembered.
+- Create, rename, reorder and favorite up to three folders next to All. Rearrange individual shortcuts, copy or move between folders, and confirm before removing a shortcut.
+- Auto-organize installed games and forwarders by estimated genre, with confirmation. Standalone NROs are excluded from bulk organization.
+- Add titles individually or in bulk by category; green check marks identify existing folder members. Browse individual NRO files, search by name and launch a highlighted title from the picker.
+- Sort All by custom order, A–Z, Z–A, newest added or oldest added. Wrap navigation and continuous directional input make large libraries easier to browse.
+- Recent Games presents the console's recent HOME title order, with selectable views and item actions.
+- Hold Y to choose a random title from the current folder or library, with artwork, name and launch confirmation.
+- Background NRO indexing and lazy metadata loading keep the homebrew browser responsive. Installed-title metadata is cached, with incremental checks for new installations.
+- Game Database options include full refresh, new-install checks, automatic checks, progress percentage and cancellation confirmation. Archived HOME titles and missing forwarders can be identified, and installed titles can be marked for batch uninstall.
+- Homebrew removal offers NRO-only, forwarder-only and full supported app-folder removal options. Installed title uninstall removes the HOME entry, with a confirmation.
 
-- In the library, press Y to add. In the picker, press X to cycle Both, Homebrew forwarders and Installed games. A green check marks titles already in the current folder. A adds an unchecked title. Y changes how the selected title is classified.
-- In the library, press L3 to rearrange shortcuts. Use the D-pad to move the selected tile or the page buttons to move by a page. L3, A or B finishes. All has its own shortcut order.
-- By default, L/R change app pages and ZL/ZR change folders. Plus creates folders and Minus opens options. Choose Controller layout in Options to swap those pairs or swap X and L3 for moving and arranging shortcuts. The picker keeps X for filters.
-- In the library, A launches, X moves a shortcut to another folder, and R3 opens a confirmation before removing a shortcut. Options also offers eleven color themes and folder management. Up to three favorite folders stay next to All.
+### Themes, layout, controller and touch
 
-## Game Database
+- Multiple color themes, adjustable text sizes, icon artwork or classic cards, and 10, 18 or 24 icons per page.
+- Raised controller badges with Xbox 360, Classic and white-on-black, blue or green palettes; independent choices for SD/NAND badges and shortcut indicators.
+- Optional folder/app options sidebar; enlarged artwork with translucent title labels; scrolling long folder names and full folder name in the heading.
+- Smooth focus animations, page navigation, current app count and live SD/NAND free-space information.
+- Reassign page/tab shoulders, Plus/Minus, arrangement and search/action controls. Reorder the main Options menu.
+- Map ZL or ZR combinations with ABXY, plus ZR directional shortcuts, to apps or Options items. Existing assignments are shown when remapping, and holding a trigger reveals assigned shortcuts.
+- Built-in controls guide, touch folder tabs and swipe navigation; two-finger horizontal swipe changes library folders.
 
-- Refresh Games List rereads names, icons and types for installed titles.
-- Check for New Installs checks installed title IDs and fetches details for new entries.
-- Auto Check controls the startup install check and starts On. Either manual action works when Auto Check is Off. Folder assignments, custom title types and shortcut order are saved independently of the database.
+### Forwarders and installation
 
-## Audio
+- Create NRO forwarders with editable HOME title, creator, icon, address-space choice and icon preview. Preserve the NRO author's metadata by default.
+- Directly install created forwarders or export an NSP separately. Optionally add the newly installed forwarder to the active folder.
+- Browse NROs by their embedded title or actual filename and start forwarder creation directly from the homebrew list or file manager.
+- Automatic AArch32 NRO forwarders using the bundled hbl32 loader; special ExeFS-template forwarders for compatible native ports.
+- Built-in NSP installation from Options or the file manager for compatible single-title base games, updates, DLC and forwarders, including supported encrypted and ticketed packages. Required console keys must already be available.
+- Configurable external installer shortcut (DBI by default) for other package formats or workflows.
+- Optional Album takeover for standard Atmosphère setups, with backup and restore of the previous hbmenu handler.
 
-Choose Audio in Options. Music and sound effects have independent switches. Select Built-in only, Custom only, or Mixed. Mixed alternates built-in and custom tracks when both are available. Music and effects start enabled with the built-in playlist selected.
+### Icon tools
 
-Put custom MP3, Ogg Vorbis (.ogg), or PCM WAV files directly in /switch/SwitchLauncher/music on the SD card. Mono and stereo are supported. WAV can be 8-, 16-, or 32-bit PCM, or 32-bit float. The launcher creates the folder and scans it when it starts. Choose Rescan custom music to refresh it while the launcher is open. Custom only stays quiet if the folder is empty. Next track skips the current track.
+- Change a game or app icon using local images, its existing artwork or online search, and restore the default at any time.
+- Search, crop, preview and save online artwork through Icon Crop NX-style providers (Brave Images, Google Images via Serper and Wikimedia Commons). Provider configuration or an API key may be required.
+- Export current icons, extract NRO artwork, save online images directly, and save beside the corresponding app or in the launcher's icon folder.
+- Replace embedded NRO icons and optionally edit author metadata. A verified full .bk backup is saved beside the original before editing, preserving the original executable and assets for recovery.
 
-## Build
+### SD card management
 
-Run make in the devkitPro shell with devkitA64, libnx, Switch SDL2/Mesa, Jansson, mpg123 and Vorbis installed.
+- Single-pane and dual-pane file browsing, with independent folders, mirrored or SD-root views and D-pad/left-stick pane switching.
+- Open, select, copy, move, paste, rename, delete, create files and folders, and inspect recursive folder size.
+- Multiple selection, confirmation before destructive actions, overwrite prompts and configurable automatic overwrite.
+- Favorite folders shared across the file explorer, icon picker and file sharing. Quick navigation to favorites, refresh and sorting by name or size, page navigation and adjustable explorer text size.
+- ZIP compression and extraction directly in the file actions menu.
+- Touch file navigation and long-press actions.
+- Create forwarders from NRO files or install compatible NSPs directly from the explorer.
 
-The document viewer uses the devkitPro portlibs packages `switch-mupdf`, `switch-libjpeg-turbo`, `switch-freetype`, `switch-harfbuzz`, `switch-libpng`, and `switch-bzip2`. The licenses and pinned source/build information are in `third-party/document-libraries`.
+### Images, PDFs, text and video
 
-The build compiles the supplied FFmpeg source for devkitA64 using `third-party/ffmpeg/build-switch.sh`. The recipe requires Bash, tar and xz. See `third-party/ffmpeg/NOTICE.txt` for the FFmpeg source and license.
+- Image previews for JPEG, PNG, BMP, GIF (first frame) and TGA, with higher-resolution decoding for supported large pictures.
+- **Picture zoom from 100% to 300%, with pinch-to-zoom and finger drag in v1.8.81.** Use ZL/ZR or A for controller zoom, D-pad or stick to pan, L/R to browse neighboring media, and X to request deletion.
+- PDF viewer with page navigation, zoom and panning, including supported password-protected documents.
+- Open and edit small text files, append lines, and create new files.
+- Built-in MP4 playback for supported H.264 video with optional AAC audio, up to 1080p. A pauses/resumes and B returns to browsing. Other recognized video formats can open through NXMP.
 
-The stb headers are from nothings/stb revision 6b5799bae8a1fe3792691ef4b72ae26434c3e799. Their licenses are in the headers. Atkinson Hyperlegible is distributed under the license in romfs/OFL.txt.
+### File transfers
 
-## SD Explorer video playback
+- **Send Files & Folders** integrates LocalSend-compatible transfers over a shared local network, including compatible Wi-Fi networks and hotspots. It works with the Windows LocalSend app, as well as compatible peers, without internet access.
+- Send individual or multiple files and folders, select a discovered receiver or enter an address, and receive transfers with accept/decline and trusted-sender options.
+- Stable device identity, transfer progress, completion sounds and transient received-file/folder notifications. Receive location and notification sound are configurable.
+- **USB MTP** exposes the microSD card to Windows File Explorer over a USB connection. Includes configurable overwrite behavior, storage color badge, controller disconnection shortcut and a black-screen mode for OLED protection.
+- Active file transfers inhibit sleep and launch shortcuts to avoid interrupting the operation.
 
-Press A on an MP4 or choose Play video from the file actions. The built-in player supports H.264 with optional AAC audio at up to 1080p. Press A again to pause or resume, or B to return to the file list. Other recognized video containers still use NXMP.
+### Audio
 
-## SD Explorer documents and photos
+- Independent browsing music and sound-effect controls, volume adjustment, previous/next track and play/pause shortcuts.
+- Built-in music, custom music or a mixed playlist. Put MP3, Ogg Vorbis or PCM WAV tracks in the music folder beside the NRO.
+- Three file-transfer notification sounds: Ding, Chime and Pulse.
 
-Press A on a JPEG or PDF file. JPEG previews decode at a reduced resolution when the original is large. For PDFs, use L/R to change pages, A to cycle zoom, the D-pad to pan, X for the deletion confirmation, and B to return to the file list. Password-protected PDFs prompt for the password when needed.
+### Updates
 
-Long folder tabs scroll automatically. The library heading includes the full active folder name. In the Add picker, hold A on a checked title to open the removal prompt. Removing it from a custom folder keeps its shortcut in All.
+- Drop a new NRO into the Update folder next to the launcher. Open **Options → Update Switch Launcher** to compare installed and available versions.
+- Install newer versions, or confirm a downgrade. Manage update candidates and backed-up versions, and choose to close and reopen after an update.
+- The latest version includes touch gestures in the picture viewer and controller zoom/pan support for pictures and PDFs.
 
-Open Options then Launchers Options to switch between independent folder and shortcut libraries. Launcher 1 keeps your existing collection. The last selection is saved. Audio, controls, and the installed-title database are shared. In the Add picker, Left from the first title or ZL from the first page wraps to the end.
+## Installation
 
-In Launchers Options, press X to rename the highlighted launcher or + to create and open a new launcher. You can keep up to 32 launchers.
+Copy SwitchLauncher.nro to the following location on your microSD card and open it through a compatible homebrew loader. Title takeover or a HOME forwarder can be used for full-memory access where supported.
 
+| Purpose | SD card path |
+| --- | --- |
+| Launcher | /switch/SwitchLauncher/SwitchLauncher.nro |
+| Custom music | /switch/SwitchLauncher/music/ |
+| Saved icons | /switch/SwitchLauncher/icons/ |
+| Exported forwarders | /switch/SwitchLauncher/forwarders/ |
+| Received files (default) | /switch/SwitchLauncher/Received/ |
+| Updates | /switch/SwitchLauncher/Update/ |
+| Library, preferences and database | /config/switch-launcher/ |
 
+If upgrading from the former SwitchFolders build, retain your original forwarder target or regenerate it for the new path. The legacy configuration directory is migrated on first launch. Album takeover installs a separate copy of the NRO; restore and re-enable takeover to update that copy.
 
-In Options, open Launcher Colors & Layout and select Icon Style to toggle between Classic and Artwork. Artwork uses larger art and places up to two lines of text on a translucent black overlay.
+## Getting around
 
-Icons per page cycles through 10, 18 and 24 in both the collection and Add Games.
+Controls vary by view and can be customized in **Options → Controller layout**. The on-screen hints and **All Controls / Shortcuts** guide show the active mappings.
 
-Tap Y to open Add Games. Hold Y in All or a folder to pick a random game from that view. Press A to launch the displayed game or B to cancel.
+| Action | Typical controls |
+| --- | --- |
+| Launch highlighted app | A |
+| Select an app | D-pad / left stick |
+| Add games to a folder | Y |
+| Random game | Hold Y |
+| Search / game actions | X / hold X (configurable) |
+| Sort All | L3 / R3 |
+| Change folder or page | L/R and ZL/ZR (configurable) |
+| Options | + or − (configurable) |
+| Music previous/next | ZL + D-pad left/right |
+| Music play/pause | ZL + D-pad down |
+| USB MTP | ZL + D-pad up |
+| Close / back | B |
 
-Press + in Add Games to pick an individual NRO from the SD card. The path is saved with the shortcut. Direct opening requires a loader that supports launching another NRO, such as hbmenu.
+## Build from source
 
-Use Options > Search Games to filter the current folder or the All collection by title. In Add Games, press L3 to search installed titles within the current filter. B clears an active search.
+Run make in the devkitPro shell with devkitA64, libnx and Switch portlibs, including SDL2/Mesa, Jansson, mpg123 and Vorbis.
 
-Hold X on a game in the library and choose Change icon. Choose a JPG or PNG from the SD card, choose Online, or restore the default icon. Online reuses Icon Crop NX search for Brave Images, Google Images through Serper, and Wikimedia Commons. Press X to search, A to preview a square crop, and A again to apply it. ZR switches providers. Google uses the shared Icon Crop NX Serper key, which can be entered with Y. Custom icons are shared across launcher profiles.
+The document viewer uses the devkitPro portlibs packages switch-mupdf, switch-libjpeg-turbo, switch-freetype, switch-harfbuzz, switch-libpng and switch-bzip2. See third-party/document-libraries for licenses and pinned build information.
 
-On All, tap X to search and tap R3 to cycle Custom, A-Z, Z-A, Newest added and Oldest added. Hold X for icon settings or hold R3 to confirm removal. Each launcher remembers its own All order.
+The build compiles FFmpeg for devkitA64 using third-party/ffmpeg/build-switch.sh. Bash, tar and xz are required. See third-party/ffmpeg/NOTICE.txt for source and licensing information.
 
-Left and Right wrap at the ends of the game grid. Holding a stick direction or D-pad direction repeats navigation. On All, tap L3 to cycle sort order backward or R3 to cycle forward; hold L3 for its previous Arrange/Move action.
+## Credits
 
-Hold X on a game in All or a folder, or find Game/App settings beneath the folder actions in Options. Move or copy the selected shortcut between folders, remove the shortcut, change its icon, or open the uninstall warning. Copy keeps both shortcuts. Uninstall removes installed software and its HOME Menu entry, or deletes the selected standalone NRO file, after confirmation. For homebrew forwarders, choose Remove forwarder only or Remove forwarder and homebrew folder. To remove the entire folder, open the app’s folder under /switch, press X to select it, then confirm the displayed path. The folder must contain a Switch NRO.
+Switch Launcher is developed by Zumoly. Thanks to the Nintendo Switch homebrew community and the projects that make these features possible, including devkitPro/libnx, SDL2, Icon Crop NX, Sphaira, LocalSend, libhaze, FFmpeg, MuPDF, stb and the bundled font and loader projects. Third-party notices and licenses are supplied with their respective sources and assets.
 
-Hold Minus in the library to search the current view. Tap Minus for its configured action. The new-folder keyboard is titled Create New Folder.
-
-
-### Homebrew Apps/Games
-
-Open Options → Homebrew Apps/Games to browse NROs under /switch. The launcher indexes filenames in the background and loads the embedded name and icon only for the focused entry. Press + to refresh after copying apps to the SD card. Press Y to open uninstall. A removes the NRO only. Y opens full removal for apps in a dedicated /switch subfolder. The confirmation shows the folder and associated HOME forwarder. Switch Launcher forwarders are matched by NRO path. Press X on the full removal screen to choose a third-party forwarder manually. The current list remains available during refresh. Press A to open a forwarder draft with the selected NRO, name and default icon. Press X to add an NRO shortcut to a folder in the active launcher.
-
-### Forwarder creation
-
-Open Options then Forwarder creation. For a standard forwarder, select an NRO, edit its HOME name, select an icon from the SD card or Online, choose its address space and review the icon preview. Install Forwarder registers it directly on the HOME Menu. Save NSP separately exports to /switch/SwitchLauncher/forwarders. The builder reads only the header_key from your existing /switch/prod.keys or /prod.keys.
-
-Special NSP mode packages a native AArch32 loader ExeFS template (a PFS0 file with main and main.npdm). It keeps the loader's title ID, address-space settings and internal target. Use a loader built for the actual port. Strike Team's loader uses sdmc:/switch/cod_st/cod_st.nro. An already packaged, encrypted installation NSP is not an ExeFS template.
-
-**Options → Install NSP** installs compatible single-title NSPs after confirmation, including Switch Launcher forwarders, base games, updates and DLC. Updates and DLC require the installed base game. The built-in installer supports rights-free packages with plain or AES-CTR metadata. AES-CTR requires the corresponding key_area_key entry in your existing prod.keys. Compatible single-title ticketed packages can also install directly. Use the configurable external installer for unsupported packages and multi-title bundles. The picker starts in the forwarder export folder when available. The installer uses the same header key and HOME registration as direct forwarder creation.
-
-The forwarder Creator field is copied from the NRO metadata when present. Edit Creator to credit a special ExeFS template or an NRO without author metadata. On the Install NSP confirmation, X opens DBI by default for games, updates and DLC. Press Y to choose another installer NRO. The shortcut is saved across sessions. Press Minus in the NRO picker to reset it to DBI. Select the package again in the installer.
-
-### Album takeover and music volume
-
-Options → Album takeover can make Switch Launcher the Album handler on a standard Atmosphère setup. It saves the current /hbmenu.nro to /hbmenu.switch-launcher-backup.nro. Return to the same option to restore it. Disable Sphaira’s Replace hbmenu on exit before switching, if enabled. The Album installation is a separate NRO copy. To update it after updating the main NRO, restore the previous handler and enable takeover again.
-
-Options → Audio → Music volume adjusts browsing music from 0% to 100% with Left/Right. The default is 60%. Sound effects have a separate on/off setting.
-
-Under Options → Launcher Colors & Layout, Button colors and SD and NAND colors cycle independently through Xbox 360, Classic, White on black, White on blue, and White on green. Xbox 360 is the default. The storage readouts use raised badges in every preset.
-
-After installing a forwarder, Switch Launcher checks for new installs and updates the just-installed forwarder’s name and icon. Metadata for other cached entries is reused. Refresh Games List remains available for a full refresh.
-
-**Options → Icon Save** exports the selected launcher icon (including an applied online icon), extracts embedded artwork from an NRO, or replaces an NRO embedded icon with a local or online image. Exports go to /switch/SwitchLauncher/icons, with numbered filenames when needed. Before each replacement the launcher saves and verifies a full backup next to the original, for example Game.nro.bk. Further edits create Game.nro.1.bk, Game.nro.2.bk, and so on. Each backup includes the icon from before that edit. The replacement writes only to the NRO’s existing icon slot. It preserves the file length, executable, title metadata, RomFS, and any extra data outside the icon. Images are compressed to fit. If an image still does not fit, the NRO is left intact. Existing launcher icon overrides take precedence until restored to default.
-
-### SD Card Management
-
-Open Options → SD Card Management. A opens a folder, launches an NRO, or shows a file preview. PNG, JPG and common text files have built-in previews. X opens Copy, Move, Rename, Delete and Properties. Folder properties shows the combined size of the files inside it and its subfolders. Delete shows the selected path and requires confirmation. Folder deletion includes its contents. To copy or move, choose the action, navigate to the destination folder, then press Y to paste. + creates a folder. ZR cycles single pane, split with the current folder mirrored to the right, and split with the SD root on the right. D-pad Left and Right switch panes. R also toggles the active pane. L refreshes, B goes up and Minus closes the manager. Both panes can browse independently. Existing destination items are protected from overwrite.
-
-### Additional tools in 1.8.0
-
-- Icon Save can search online and save icons without applying them. Y also exports the image from the normal online preview.
-- In Add Games, R3 opens uninstall. The forwarder-only choice leaves the target NRO and data folder in place. Full uninstall displays the expected app folder if the forwarder target can be identified.
-- In Homebrew Apps/Games, Minus shows missing targets for tracked forwarders and recognized forwarders with readable, unencrypted target metadata. A opens forwarder-only uninstall.
-- Standard forwarder creation shows the NRO’s embedded title. AArch32 NROs automatically use the bundled hbl32 loader, with no separate loader NSP. Raw Android APKs are outside this format.
-- In SD Card Management, L3 creates a text file. When previewing a text file below 4 KiB, X edits the selected line and Y appends a line. The image preview supports JPG, PNG, BMP, GIF (first frame) and TGA.
-
-Hold ZL and tap D-pad Left or Right to play the previous or next track. Options → Auto-organize by genre groups titles from the installed games and HOME forwarders into folders in the active launcher. Classification uses title names. Existing folder memberships are preserved. Run it again after adding titles.
-
-In Launcher Options, Y deletes a launcher after confirmation while keeping installed software. In Add Games, hold L and press A to add the entire selected category to the current folder after confirmation. Existing shortcuts are skipped, and standalone NROs are excluded from bulk add and auto-organize.
-
-Options → Game Database → Archived titles & batch uninstall shows HOME entries without installed content and distinguishes known game-card entries. X switches between archived and all HOME titles, A marks an entry, and Y opens confirmation. Standalone NROs use their existing uninstall tool.
-
-The library tabs are Homebrews (NRO), Homebrews (Forwarders), Switch Games, All, and then your folders. The NRO section shows NROs discovered under /switch without importing them. The two installed-title sections show the console catalog independently of folder membership. Use the tab shoulder buttons to move between sections and folders. D-pad Left and Right navigate the grid. In Add Games, hold ZL and press A to launch the highlighted title. When a folder is active, press Y after installing a forwarder to add it to that folder.
-
-The three built-in tabs are automatic lists. In Homebrews (NRO), focusing an app shows its embedded name. Hold X for NRO-only or folder deletion, launcher icon changes, embedded icon replacement, and icon export.
-
-Hold X in Homebrews (NRO) and select Install forwarder to open a draft for that NRO. In SD Card Management, A on an NSP opens install confirmation, L/R change pages, D-pad Left/Right switch panes, and R3 refreshes.
-
-Single-title ticketed NSPs can install through the file manager using their matching ticket and certificate chain. Horizon processes the original tickets. Common-ticket AES-CTR metadata requires the corresponding titlekek entry in your console key file. Other package formats may still need the external installer.
